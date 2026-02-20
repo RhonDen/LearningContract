@@ -1,0 +1,197 @@
+/* style.css - learning contract with subtle colors */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ece9e0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: #2c3e4f;
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* main container - soft card */
+.contract-container {
+  max-width: 1100px;
+  width: 100%;
+  background: #fefcf7;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px -15px rgba(60, 60, 70, 0.2);
+  padding: 2.5rem 2.2rem;
+  border: 1px solid #e2dad1;
+}
+
+/* header with name */
+.page-header {
+  margin-bottom: 2.5rem;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #4a5c6c;
+  margin-bottom: 0.25rem;
+}
+
+.student-name {
+  font-size: 1.2rem;
+  font-weight: 350;
+  color: #8a7a6b;
+  margin-bottom: 1rem;
+}
+
+.header-line {
+  height: 2px;
+  width: 80px;
+  background: #d9cdbc;
+  margin-top: 0.5rem;
+}
+
+/* grid layout */
+.sections-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.8rem;
+  margin: 2rem 0 2.5rem;
+}
+
+/* section cards - subtle color palette */
+.section-card {
+  padding: 1.8rem 1.8rem 2rem;
+  border-radius: 20px;
+  transition: transform 0.2s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-3px);
+}
+
+/* individual color themes - muted, not bright */
+.expectations {
+  background: #f0f1ee;
+  border-left: 5px solid #8f9aa0;
+}
+
+.motivations {
+  background: #ede7e0;
+  border-left: 5px solid #b7aa9d;
+}
+
+.contributions {
+  background: #eae9e5;
+  border-left: 5px solid #a5b3aa;
+}
+
+.hindrances {
+  background: #e7e3dd;
+  border-left: 5px solid #bc9f8b;
+}
+
+/* headings */
+.section-card h2 {
+  font-size: 1.5rem;
+  font-weight: 450;
+  margin-bottom: 1.2rem;
+  color: #5a6b7a;
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+}
+
+/* bullet list styling */
+.styled-list {
+  list-style: none;
+}
+
+.styled-list li {
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+  color: #3f4e5c;
+  font-size: 1rem;
+}
+
+/* custom dash/bullet */
+.styled-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #9b8574;
+  font-weight: 300;
+}
+
+/* different dash colors per section */
+.expectations .styled-list li::before {
+  color: #7b8b92;
+}
+
+.motivations .styled-list li::before {
+  color: #b19f8e;
+}
+
+.contributions .styled-list li::before {
+  color: #8f9e94;
+}
+
+.hindrances .styled-list li::before {
+  color: #b2917e;
+}
+
+/* footer */
+.contract-footer {
+  margin-top: 1.5rem;
+}
+
+.signature-line {
+  height: 1px;
+  background: #dbd2c7;
+  width: 100%;
+  margin-bottom: 1.2rem;
+}
+
+.signed-by {
+  font-size: 1rem;
+  color: #8f8173;
+  text-align: right;
+  font-weight: 350;
+  letter-spacing: 1px;
+}
+
+/* responsive */
+@media screen and (max-width: 750px) {
+  body {
+    padding: 1rem;
+    align-items: flex-start;
+  }
+  
+  .contract-container {
+    padding: 1.8rem 1.2rem;
+  }
+  
+  .sections-wrapper {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  
+  .page-header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .section-card {
+    padding: 1.3rem;
+  }
+  
+  .student-name {
+    font-size: 1rem;
+  }
+}
